@@ -1,0 +1,104 @@
+:root{
+  --blue-900:#0d2c5a; /* dark blue for sidebar */
+  --blue-800:#143a73;
+  --blue-700:#1c4b90;
+  --accent:#ffc857; /* warm accent */
+  --bg:#f7f9fc; /* page background */
+  --text:#1f2937; /* main text */
+  --muted:#6b7280; /* secondary text */
+  --card:#ffffff;
+  --error:#ef4444;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color:var(--text);
+  background:var(--bg);
+}
+
+.app{
+  display:flex;
+  min-height:100vh;
+}
+
+.sidebar{
+  width:240px;
+  background:linear-gradient(180deg,var(--blue-900),var(--blue-800));
+  color:#e5e7eb;
+  padding:20px 16px;
+  display:flex;
+  flex-direction:column;
+}
+.brand{
+  font-weight:700;
+  letter-spacing:.2px;
+  margin-bottom:16px;
+}
+.menu{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.menu-item{
+  color:#c7d2fe;
+  text-decoration:none;
+  padding:10px 12px;
+  border-radius:8px;
+}
+.menu-item:hover{background:rgba(255,255,255,.06)}
+.menu-item.active{background:rgba(255,255,255,.12); color:#fff}
+
+.content{
+  flex:1;
+  padding:24px 28px;
+}
+
+.page h1{
+  margin:0 0 16px 0;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap:16px;
+}
+
+.card{
+  background:var(--card);
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:16px;
+  box-shadow:0 1px 2px rgba(0,0,0,.04);
+}
+.card.error{border-color:var(--error); color:#b91c1c}
+
+.muted{color:var(--muted); font-size:0.875rem}
+
+.stats{display:flex; gap:16px}
+.stat{
+  background:var(--card);
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:16px;
+  min-width:160px;
+}
+.stat-number{font-size:1.5rem; font-weight:700}
+.stat-label{display:block; color:var(--muted)}
+
+.chat-box{display:flex; flex-direction:column; gap:16px}
+.chat-input{display:flex; gap:8px}
+.chat-input input{
+  flex:1; padding:10px 12px; border:1px solid #d1d5db; border-radius:8px; background:#fff
+}
+.chat-input button{
+  background:var(--blue-700); color:#fff; border:none; border-radius:8px; padding:10px 14px; cursor:pointer
+}
+.messages{display:flex; flex-direction:column; gap:12px}
+.message{background:var(--card); border:1px solid #e5e7eb; border-radius:12px; padding:12px}
+.message-header{display:flex; justify-content:space-between; margin-bottom:6px}
+.author{font-weight:600}
+
+
